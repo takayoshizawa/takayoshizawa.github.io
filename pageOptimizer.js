@@ -119,7 +119,6 @@ Pervasive Computing for Vehicular Systems</em>, doi:<a href="https://doi.org/10.
         <li>Elsevier Computer Standards & Interfaces</li>
         <li>Elsevier Journal of Information Security and Applications</li>
         <li>Elsevier Journal of Traffic and Transportation Engineering</li>
-        <li>Elsevier Mathematics</li>
         <li>IEEE Communications Standards Magazine</li>
         <li>IEEE Conference on Standards for Communications and Networking (CSCN), 2023~2026</li>
         <li>IEEE Internet of Things Journal</li>
@@ -135,6 +134,7 @@ Pervasive Computing for Vehicular Systems</em>, doi:<a href="https://doi.org/10.
         <li>Journal of Autonomous Intelligence</li>
         <li>MDPI Future Internet</li>
         <li>MDPI Computers</li>
+        <li>MDPI Mathematics</li>
         <li>MDPI Network</li>
         <li>MDPI Sensors</li>
         <li>MDPI Telecom</li>
