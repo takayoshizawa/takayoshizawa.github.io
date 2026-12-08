@@ -6,7 +6,7 @@
       <br><br>
       <div class="bottom-nav">
         <div>
-          <p style="color:gray;">Last Update: 2026-11-24 </p>
+          <p style="color:gray;">Last Update: 2026-12-09 </p>
         </div>
       </div>
       `
@@ -119,6 +119,7 @@ Pervasive Computing for Vehicular Systems</em>, doi:<a href="https://doi.org/10.
         <li>Elsevier Computer Standards & Interfaces</li>
         <li>Elsevier Journal of Information Security and Applications</li>
         <li>Elsevier Journal of Traffic and Transportation Engineering</li>
+        <li>Elsevier Mathematics</li>
         <li>IEEE Communications Standards Magazine</li>
         <li>IEEE Conference on Standards for Communications and Networking (CSCN), 2023~2026</li>
         <li>IEEE Internet of Things Journal</li>
